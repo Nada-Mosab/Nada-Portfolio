@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(235, 244, 246);
+    color: rgb(9, 99, 126);
+    line-height: 1.6;
+}
+
+.navbar{
+    background-color: rgb(9, 99, 126);
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand-name {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: default;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 5px;
+}
+
+.nav-links a:hover {
+    color: rgb(122, 178, 178);
+    border-bottom: 2px solid rgb(122, 178, 178);
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 150px;
+    min-height: 600px;
+}
+
+.hero-image .placeholder-img {
+    width: 600px;
+    height: 400px;
+    background-color: rgb(122, 178, 178);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 15px 15px 0px rgb(193, 227, 233);
+    overflow: hidden;
+}
+
+.hero-content h1 {
+    font-size: 56px;
+    margin-bottom: 15px;
+}
+
+.btn-contact {
+    background-color: rgb(8, 131, 149);
+    width: 140px;
+    height: 45px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    margin-top: 30px;
+    
+}
+
+.btn-contact:hover {
+    background-color: rgb(9, 99, 126);
+    transform: scale(1.05)
+}
+
+.skills {
+    padding: 120px 170px;
+    text-align: center;
+}
+
+.skills h2 {
+    font-size: 30px;
+    margin-bottom: 50px;
+    display: inline-block;
+    border-bottom: 4px solid rgb(122, 178, 178);
+}
+
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-card {
+    width: 160px;
+    height: 100px;
+    background-color: white;
+    border: 3px solid rgb(122, 178, 178);
+    border-radius: 15px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin: 15px;
+}
+
+.skill-card:hover {
+    background-color:rgb(122, 178, 178) ;
+    color: white;
+}
+
+.projects {
+    padding: 120px 170px;
+    text-align: center;
+}
+
+.projects h2 {
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project-content {
+    padding: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; 
+}
+
+.project-box h3 {
+    font-size: 22px;
+    color: rgb(9, 99, 126);
+}
+
+.project-box h4 {
+    font-size: 18px;
+    color: rgb(9, 99, 126);
+}
+
+.project-box p {
+    font-size: 16px;
+    color: #444; 
+    line-height: 1.4;
+}
+
+.project-link {
+    background-color: rgb(235, 244, 246);
+    text-decoration: none;
+    color: rgb(8, 131, 149);
+    font-weight: bold;
+    font-size: 16px;
+    border: 2px solid rgb(8, 131, 149);
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.project-link:hover {
+    background-color: rgb(8, 131, 149);
+    color: white;
+}
+
+.project-box {
+    width: 350px;
+    height: 350px;
+    background-color: rgb(206, 235, 240);
+    border: 3px solid rgb(9, 99, 126);
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    overflow: hidden;
+}
+
+.project-box:hover {
+    box-shadow: 0 15px 30px rgba(9, 99, 126, 0.2);
+}
+
+.contact {
+    background-color: rgb(9, 99, 126);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.social-icons-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.social-logo {
+    width: 30px; 
+    height: 30px;
+    filter: brightness(0) invert(1);
+    transition: 0.3s ease;
+}
+
+.social-logo:hover {
+    transform: scale(1.2);
+}
+
+ 
